@@ -1,0 +1,18 @@
+{
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "minSdk": 24,
+  "sizeBytes": 10397461,
+  "sha256": "d6a9dc526118963ef73cab293886ba8d130c683be14345342f5199321ca58e3a",
+  "forceUpdate": false,
+  "apkUrls": [
+    "https://aka.doubaocdn.com/s/7clVC70F63"
+  ],
+  "changelog": [
+    "升级改为应用内自助更新：App 内点「检查更新」即可下载安装，不用再找电脑传包",
+    "更新清单走 jsDelivr / raw.githubusercontent 双镜像，前一个不通自动切换",
+    "下载后校验 SHA-256 与文件体积，避免半包安装失败",
+    "首次安装需在系统里允许「安装未知应用」，App 会自动跳到该开关",
+    "修复部分机型「我的」页升级设置项显示异常"
+  ]
+}
