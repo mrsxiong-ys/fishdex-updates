@@ -1,15 +1,15 @@
 {
-  "versionCode": 19,
-  "versionName": "2.2.5",
+  "versionCode": 20,
+  "versionName": "2.2.6",
   "minSdk": 24,
-  "sizeBytes": 10634393,
-  "sha256": "e70f24c95041beb8a32fdbbd45e44374bb651b471cb551494f12c6ebd6af19f3",
+  "sizeBytes": 10633597,
+  "sha256": "e4e76fdde452a90606dce639d1f16011d403c3c6776dc40dbd7b376219b74859",
   "forceUpdate": false,
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/DbQzVe6EQl"
+    "https://aka.doubaocdn.com/s/6hV1eDetJB"
   ],
   "changelog": [
-    "水域地图整页滚动：覆盖度与本月推荐随列表上滚，水域卡片区域变大",
-    "五个页面统一英文小标 + 中文大标题"
+    "图鉴与排行榜的标题、分段切换、榜单维度固定不滚动",
+    "水域地图页保持不变"
   ]
 }
