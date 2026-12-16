@@ -2,14 +2,14 @@
   "versionCode": 9,
   "versionName": "1.7.0",
   "minSdk": 24,
-  "sizeBytes": 10562765,
-  "sha256": "d9106c4146c60184241ceb9ed38c7b4a49753cad71be0669543f02d6d5c98a41",
+  "sizeBytes": 10562837,
+  "sha256": "1e03cff847b28820a09c09b299120056c7a8da2bce79705ca0c5bfad4fcd143d",
   "forceUpdate": false,
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/LVSN5PGz1T"
+    "https://aka.doubaocdn.com/s/GzoJhkbNog"
   ],
   "changelog": [
-    "图鉴新增 5/10/25/50/75/100 种六档里程碑，达成即发永久徽章，进赛季徽章墙",
+    "图鉴新增六档里程碑（5/10/20/30/40/50 种），达成即发永久徽章，进赛季徽章墙",
     "会员改三档：月卡 ¥29、季卡 ¥79（省 ¥8）、年卡 ¥268（省 ¥80）；权益改为不限次识别、稀有度雷达、附近未解锁清单、完整排行榜、高清鱼卡导出",
     "首页新增「保护物种 随手放流」公益卡：中华鲟、胭脂鱼、松江鲈",
     "图鉴、渔获、排行、我的四个页头统一加「分享」，一键生成带自己图鉴进度的邀请卡",
