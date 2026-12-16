@@ -1,16 +1,15 @@
 {
-  "versionCode": 15,
-  "versionName": "2.2.1",
+  "versionCode": 16,
+  "versionName": "2.2.2",
   "minSdk": 24,
-  "sizeBytes": 10632057,
-  "sha256": "fefb4f728340523572ea1e5ba6f05c5e3b7d52ee4da6c29995f9056b3a57ef2a",
+  "sizeBytes": 10634053,
+  "sha256": "6bea91cd7fe4dd096d13900e04c553f0177e2626005efe7d98558738a0c3a168",
   "forceUpdate": false,
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/1brH9kFRzv"
+    "https://aka.doubaocdn.com/s/vZi0B0tNxS"
   ],
   "changelog": [
-    "排行榜四个维度按钮缩小等宽，四个一屏全部可见",
-    "领奖台高度压缩，给下方榜单让出空间",
-    "本周推荐鱼种改为溪钓/河钓/海钓各一条，全国钓友都能参与"
+    "图鉴页改为整页滚动，头卡跟着列表向上滚",
+    "完成度卡压缩：里程碑六档一行，稀有度分布默认收起"
   ]
 }
