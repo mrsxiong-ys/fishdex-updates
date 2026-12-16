@@ -1,15 +1,15 @@
 {
-  "versionCode": 20,
-  "versionName": "2.2.6",
+  "versionCode": 21,
+  "versionName": "2.2.7",
   "minSdk": 24,
-  "sizeBytes": 10633597,
-  "sha256": "e4e76fdde452a90606dce639d1f16011d403c3c6776dc40dbd7b376219b74859",
+  "sizeBytes": 10634145,
+  "sha256": "78f086808a1465514e597b2874e0af79b3b1c089c313882347caf91f1a860332",
   "forceUpdate": false,
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/6hV1eDetJB"
+    "https://aka.doubaocdn.com/s/AzDQmhEHRL"
   ],
   "changelog": [
-    "图鉴与排行榜的标题、分段切换、榜单维度固定不滚动",
-    "水域地图页保持不变"
+    "识别页与钓友中心页头改为固定，不再随内容滚动",
+    "图鉴与排行榜的标题、切换、维度保持固定"
   ]
 }
