@@ -1,16 +1,16 @@
 {
-  "versionCode": 14,
-  "versionName": "2.2.0",
+  "versionCode": 15,
+  "versionName": "2.2.1",
   "minSdk": 24,
-  "sizeBytes": 10626277,
-  "sha256": "7a305b0d751fcbc6dc00eb728761d6b842aa4c1ba7af45641425848c08845b90",
+  "sizeBytes": 10632057,
+  "sha256": "fefb4f728340523572ea1e5ba6f05c5e3b7d52ee4da6c29995f9056b3a57ef2a",
   "forceUpdate": false,
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/Ad5Ktyxyvq"
+    "https://aka.doubaocdn.com/s/1brH9kFRzv"
   ],
   "changelog": [
-    "排行榜改用领奖台版式，前三名一眼可见",
-    "全国榜/同城榜按钮加大，维度名统一为最大单尾",
-    "我的名次、排名走势移入榜单流，第4名起单独标注"
+    "排行榜四个维度按钮缩小等宽，四个一屏全部可见",
+    "领奖台高度压缩，给下方榜单让出空间",
+    "本周推荐鱼种改为溪钓/河钓/海钓各一条，全国钓友都能参与"
   ]
 }
