@@ -1,15 +1,15 @@
 {
-  "versionCode": 18,
-  "versionName": "2.2.4",
+  "versionCode": 19,
+  "versionName": "2.2.5",
   "minSdk": 24,
-  "sizeBytes": 10635153,
-  "sha256": "5a3f5d4f147b76b96211f36297e33ceb7ac330ceaae260d6629358c622d0f50e",
+  "sizeBytes": 10634393,
+  "sha256": "e70f24c95041beb8a32fdbbd45e44374bb651b471cb551494f12c6ebd6af19f3",
   "forceUpdate": false,
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/dYELyN4nAU"
+    "https://aka.doubaocdn.com/s/DbQzVe6EQl"
   ],
   "changelog": [
-    "五个页面左上角统一英文小标 + 中文大标题",
-    "本周推荐鱼种已改为溪钓/河钓/海钓三目标"
+    "水域地图整页滚动：覆盖度与本月推荐随列表上滚，水域卡片区域变大",
+    "五个页面统一英文小标 + 中文大标题"
   ]
 }
