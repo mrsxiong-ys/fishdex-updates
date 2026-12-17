@@ -1,15 +1,15 @@
 {
-  "versionCode": 21,
-  "versionName": "2.2.7",
+  "versionCode": 22,
+  "versionName": "2.2.8",
   "minSdk": 24,
-  "sizeBytes": 10634145,
-  "sha256": "78f086808a1465514e597b2874e0af79b3b1c089c313882347caf91f1a860332",
+  "sizeBytes": 10633597,
+  "sha256": "5b5cc134420f0210884a483d144c2fecf28435c08a08135afdead940dad6904c",
   "forceUpdate": false,
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/AzDQmhEHRL"
+    "https://aka.doubaocdn.com/s/drkqt3M2gJ"
   ],
   "changelog": [
-    "识别页与钓友中心页头改为固定，不再随内容滚动",
-    "图鉴与排行榜的标题、切换、维度保持固定"
+    "引导页拍照识鱼卡副文案改为白色并加大",
+    "引导页底部额度提示条删除"
   ]
 }
