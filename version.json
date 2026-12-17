@@ -1,15 +1,14 @@
 {
-  "versionCode": 22,
-  "versionName": "2.2.8",
+  "versionCode": 23,
+  "versionName": "2.2.9",
   "minSdk": 24,
-  "sizeBytes": 10633597,
-  "sha256": "5b5cc134420f0210884a483d144c2fecf28435c08a08135afdead940dad6904c",
+  "sizeBytes": 10633649,
+  "sha256": "297a9bf83f459b6f37898b70186d6bf8fe566db75832cc0a5bcec8368613669b",
   "forceUpdate": false,
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/drkqt3M2gJ"
+    "https://aka.doubaocdn.com/s/cZVnR0I3Rw"
   ],
   "changelog": [
-    "引导页拍照识鱼卡副文案改为白色并加大",
-    "引导页底部额度提示条删除"
+    "引导页拍照识鱼卡副文案缩小并强制单行"
   ]
 }
