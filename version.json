@@ -1,14 +1,16 @@
 {
-  "versionCode": 23,
-  "versionName": "2.2.9",
+  "versionCode": 24,
+  "versionName": "2.3.0",
   "minSdk": 24,
-  "sizeBytes": 10633649,
-  "sha256": "297a9bf83f459b6f37898b70186d6bf8fe566db75832cc0a5bcec8368613669b",
+  "sizeBytes": 10654105,
+  "sha256": "a153e8b3b16c8aa1632431d3ea60bf5eaf17ce2b397d9d8bc3fc9b5ee168ee0f",
   "forceUpdate": false,
   "apkUrls": [
-    "https://aka.doubaocdn.com/s/cZVnR0I3Rw"
+    "https://aka.doubaocdn.com/s/p1F2vPLZ0G"
   ],
   "changelog": [
-    "引导页拍照识鱼卡副文案缩小并强制单行"
+    "新增 AI 模型管理：填入 Agnes 等 OpenAI 兼容模型即可真识别",
+    "识别页显示通道标识（AI 模型 / 自建服务 / 演示模式）",
+    "识别失败自动回退并给出可读原因"
   ]
 }
