@@ -1,16 +1,1 @@
-{
-  "versionCode": 24,
-  "versionName": "2.3.0",
-  "minSdk": 24,
-  "sizeBytes": 10654105,
-  "sha256": "a153e8b3b16c8aa1632431d3ea60bf5eaf17ce2b397d9d8bc3fc9b5ee168ee0f",
-  "forceUpdate": false,
-  "apkUrls": [
-    "https://aka.doubaocdn.com/s/p1F2vPLZ0G"
-  ],
-  "changelog": [
-    "新增 AI 模型管理：填入 Agnes 等 OpenAI 兼容模型即可真识别",
-    "识别页显示通道标识（AI 模型 / 自建服务 / 演示模式）",
-    "识别失败自动回退并给出可读原因"
-  ]
-}
+ewogICJ2ZXJzaW9uQ29kZSI6IDI1LAogICJ2ZXJzaW9uTmFtZSI6ICIyLjMuMSIsCiAgIm1pbkRrIjogMjQsCiAgInNpemVCeXRlcyI6IDEwNjU2MDMzLAogICJzaGEyNTYiOiAiOTMwMzE4YzNkNmUwYjJmZWM4M2FiMGRhNDcxOTI3ODIyOTllMDgwNjY5NzA1NWEyYWNjMDZjYmFkNmJkM2M5MyIsCiAgImZvcmNlVXBkYXRlIjogZmFsc2UsCiAgImFwa1VybHMiOiBbCiAgICAiaHR0cHM6Ly9ha2EuZG91YmFvY2RuLmNvbS9zLzlVWWJnclZ3N04iCiAgXSwKICAiY2hhbmdlbG9nIjogWwogICAgIuivhuWIq+mBh+WIsOaooeWei+mZkOa1ge+8iDQyOe+8ieaXtuiHquWKqOmAgOmBv+mHjeivle+8jOS4jeWGjeeri+WIuuaOieWIsOa8lOekuuaooeW8jyIsCiAgICAn6ZSZ6K+v5o+Q56S65pS55oiQ5Y+v5pON5L2c55qE5paH5qGI77ya6ZmQ5rWBIC8gS2V5IOaXoOaViCAvIOWcsOWdgOmUryAvIOWbvueJh+i/h+Wkp+WIhuWIq+e7meWHuuWkhOeQhuWKnuazlScsCiAgICAn6K+G5Yir5Zu+54mH6L+b5LiA5q2l5Y6L57yp77yI6ZW36L65IDg5NiPjgIHotKjph48gNzXvvInvvIzpmY3kvY7ljZXmrKHor7fmsYLlvIDplIAnCiAgXQp9Cg==
